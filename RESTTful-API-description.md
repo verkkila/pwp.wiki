@@ -139,7 +139,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+A template is a list of activities. An activity has a name, date, target amount and actual amount, as well as a note. A template by itself only contains the names and target amounts for activities. A routine is a template that has been filled by the user and assigned a time and date. The event log contains routines and activities.
 
 
 
