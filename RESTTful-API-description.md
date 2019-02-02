@@ -236,6 +236,6 @@ Also our web API is related to Task managament/logging, and the web has many tas
 |:------: |:----------:|:----------------:|
 |||| 
 |||| 
-|||| 
+| description, use cases, concepts | Valtteri Erkkilä | 2h | 
 |||| 
 |||| 
