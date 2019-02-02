@@ -91,7 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+The diary API allows users to create templates of desired activities as well as use these templates to keep track of their progress and previous activity. It also allows the user to log and view miscellaneous events. The purpose of this API is to help people create applications for time management, progress tracking or otherwise functioning as a daily helper.
 
 ## Main concepts and relations
 ---
@@ -178,10 +178,11 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 ---
 
+One usage for this API would be a mobile application that functions as a workout tracker. The user first creates a template of their workout and after he has completed it he can simply fill in the sets and repetitions for each exercise. The filled template will be saved into a diary and the user can this way track their progression on each exercise.
 
+Another way to use this API would be to use it as a study planner. The user fills in the courses he is currently studying into a daily schedule, possibly varying for each day. Every day the student can records the amount of time spent studying. The event log could be used to record difficult areas in courses or key points for midterms or finals.
 
-:pencil2: *Write here your text*
-
+Third usage for this API would be a grocery shopping list tracker. It allows for easily navigating through the grocery store without having to remember which things he might need.
 
 
 ## Related work
