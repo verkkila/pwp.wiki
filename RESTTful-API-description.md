@@ -222,9 +222,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
+Calendars are usually used when managing daily tasks and logging important information of given days. For example [Google calendar](https://www.google.com/calendar), could be used to log your daily tasks, which is what our web API is about. 
+Google calendar is CRUD RESTful API, beause you can <b>C</b>reate events, you <b>R</b>ead/view events, you can <b>U</b>pdate events and you can <b>D</b>elete events, these are done somewhere in the server. RESTful architecture because of their documentation [LINK](https://developers.google.com/calendar/v3/reference/) allows the clients to modify the resources. Client that uses the RESTful API's is for example web browser using GET request on https://www.google.com/calendar.
+
+Also our web API is related to Task managament/logging, and the web has many task management systems for example [Trello](https://trello.com/). Trello is architectually similiar to [Google calendar](https://www.google.com/calendar), as it uses CRUD RESTful.
 
 
-:pencil2: *Write here your text*
 
 
 
