@@ -238,7 +238,7 @@ Also our web API is related to Task managament/logging, and the web has many tas
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Related work|Tuomas Koivuaho|1.5h| 
-|||| 
+|description, use cases, concepts|Valtteri Erkkilä|2h| 
 |||| 
 |||| 
 |||| 
