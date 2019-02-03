@@ -182,7 +182,10 @@ One usage for this API would be a mobile application that functions as a workout
 
 Another way to use this API would be to use it as a study planner. The user fills in the courses he is currently studying into a daily schedule, possibly varying for each day. Every day the student can records the amount of time spent studying. The event log could be used to record difficult areas in courses or key points for midterms or finals.
 
-Third usage for this API would be a grocery shopping list tracker. It allows for easily navigating through the grocery store without having to remember which things he might need.
+Third usage for this API would be a grocery shopping list tracker. It allows for easily navigating through the grocery store without having to remember which things he might need. Also could store references to items bought, receipts etc.
+
+Another usage would be to track your time usage on different tasks throughout the day. This could be used in bussiness, such as software development like JIRA, Trello, but more personal.
+
 
 
 ## Related work
@@ -236,6 +239,6 @@ Also our web API is related to Task managament/logging, and the web has many tas
 |:------: |:----------:|:----------------:|
 |Related work|Tuomas Koivuaho|1.5h| 
 |||| 
-| description, use cases, concepts | Valtteri Erkkilä | 2h | 
+|||| 
 |||| 
 |||| 
