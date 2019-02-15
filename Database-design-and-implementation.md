@@ -74,10 +74,11 @@ Describe your database. The documentation must include:
 </ul>
 You can use the table skeleton provided below
 
+![](https://github.com/verkkila/pwp/blob/master/images/database_design.png)
+
 For this section you can use a visual tool to generate a diagram. Be sure that the digram contains all the information provided in the models. Some tools you can use include: <a href="https://dbdesigner.net">https://dbdesigner.net/</a>, <a href="https://www.lucidchart.com/pages/tour/ER_diagram_tool">https://www.lucidchart.com/pages/tour/ER_diagram_tool</a>, <a href="https://dbdiffo.com/">https://dbdiffo.com/</a>
 
 </bloquote>
-
 </details>
 
 ---
