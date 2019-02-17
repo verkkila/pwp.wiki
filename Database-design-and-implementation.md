@@ -304,7 +304,7 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Designing models & few tests|Tuomas Koivuaho| 2h| 
 |||| 
 |||| 
 |||| 
