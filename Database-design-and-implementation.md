@@ -107,12 +107,55 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
+Table for Event
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|positive||unique|| 
+|name|string||user-provided name of the event||| 
+|goal|integer||target amount of hours, repetitions, etc. for this event|nullable||
+|value|integer||recorded amount of hours, repetitions, etc. for this event|nullable||
+|duration|integer||duration of this event|nullable||
+|note|string||extra information regarding this event|||
+
+Table for RoutineEvents
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|routine_id|integer|positive|||foreign key to Routine.id|
+|event_id|integer|positive|||foreign key to Event.id|
+
+Table for Item
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|positive||||
+|name||||||
+|value||||||
+
+Table for RoutineItems
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|routine_id|integer|positive||||
+|item_id|integer|positive||||
+
+Table for Routine
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|positive||unique||
+|name|string|||||
+|start_time|time||starting time of this routine, e.g. 14:00|||
+|end_time|time||end time of this routine, e.g. 16:00|||
+
+Table for RecurringRoutine
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|routine_id|integer|positive|||foreign key to Routine.id|
+|recurring_interval|integer|positive|amount of time between occurrences of this routine|||
+|recurring_count|integer|positive|how many times this routine should repeat|||
 
 ![](https://github.com/verkkila/pwp/blob/master/images/database_design.png)
 
