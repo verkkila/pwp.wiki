@@ -178,15 +178,21 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 ---
 
+### User use cases:
 One usage for this API would be a mobile application that functions as a workout tracker. The user first creates a template of their workout and after he has completed it he can simply fill in the sets and repetitions for each exercise. The filled template will be saved into a diary and the user can this way track their progression on each exercise.
 
 Another way to use this API would be to use it as a study planner. The user fills in the courses he is currently studying into a daily schedule, possibly varying for each day. Every day the student can records the amount of time spent studying. The event log could be used to record difficult areas in courses or key points for midterms or finals.
+
 
 Third usage for this API would be a grocery shopping list tracker. It allows for easily navigating through the grocery store without having to remember which things he might need. Also could store references to items bought, receipts etc.
 
 Another usage would be to track your time usage on different tasks throughout the day. This could be used in bussiness, such as software development like JIRA, Trello, but more personal.
 
+### Machine use cases:
 
+With all user use case kept in mind, if the recognition of those processes could/will be automated, then the automation process also cloud log with out user inference with this API.
+
+Another use is that when paying bills in online banking you could log the bills paid with the API.  
 
 ## Related work
 ---
