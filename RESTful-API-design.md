@@ -115,14 +115,18 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url          | Resource description          |
-|:-------------------: |:---------------------:|:-----------------------------:|
-|Calendar      		   |                       |Calendar view of schedules     |
-|Schedule       	   |                       |Invidual schedule information  |
-|Repeating schedules   |                       |Schedules that are reoccuring  |
-|Event	        	   |                       |Schedules Events               |
-|Item                  |                       |Schedules items                |
-|Task                  |                       |Schedules tasks                |
+|  Resource name       | Resource url          | Resource description                            |
+|:---------------------------:|:-------------------------------------------------------------------------:|:-----------------------------:|
+|Schedule collection                    |/schedules/                                                            |Calendar view of schedules     |
+|Schedule       	                             |/schedule/<schedule_id>/                                   |Invidual schedule information  |
+|Repeating schedules collection |/repeating_schedules/                                           |Collection of reoccurring schedules  |
+|Repeating schedules                   |/repeating_schedules/<repeat_id>/                    |Specific reoccurring schedule  |
+|Event collection                          |/schedule/<schedule_id>/events/                       |Schedule's event collection|
+|Event                                           |/schedule/<schedule_id>/events/<event_id>/  |Schedule's individual events|
+|Item collection                            |/schedule/<schedule_id>/items/                        |Schedule's item collection|
+|Item                                             |/schedule/<schedule_id>/items/<item_id>/     |Schedule's individual items|
+|Task collection                            |/schedule/<schedule_id>/tasks/                         |Schedule's task collection|
+|Task                                             |/schedule/<schedule_id>/tasks/<task_id>/        |Schedule's individual tasks|
 
 
 :pencil2: *Draw here your state machine diagram*
