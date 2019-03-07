@@ -21,11 +21,11 @@ In this chapter, the students&nbsp;<strong>must design the RESTful API.The minim
 </ul>
 
 <p>
-	You have two options:
-		<ol>
-			<li>Implement the API using a non-hypermedia format (RESTful CRUD). In this case, it is mandatory that all your resources are connected. <strong>You cannot get full points in this section if you do not design your API using an hypermedia format</strong></li>
-			<li>Using an hypermedia format. Lots of examples provided in Exercise 3. You can get full points. In this case you need to clearly include in the documentation a profile with link relations and semantic descriptors.</li>
-		</ol>
+    You have two options:
+        <ol>
+            <li>Implement the API using a non-hypermedia format (RESTful CRUD). In this case, it is mandatory that all your resources are connected. <strong>You cannot get full points in this section if you do not design your API using an hypermedia format</strong></li>
+            <li>Using an hypermedia format. Lots of examples provided in Exercise 3. You can get full points. In this case you need to clearly include in the documentation a profile with link relations and semantic descriptors.</li>
+        </ol>
 
 </p>
 
@@ -102,10 +102,10 @@ You can get a maximum of 25 points after completing this section. More detailed 
 You can get a maximum of 2.5 points after completing this section.
 
 <ul>
-	<li>Resource table with URLs and short descriptions is provided: <strong>0.5</strong></li>
-	<li>State diagram with transitions exists (see below): <strong>0.5</strong></li>
-	<li>State diagram follows relationships from DL1: <strong>0.5</strong></li>
-	<li>State diagram is correct, states make sense, transitions are clear and all possible transitions documented: <strong>1.0</strong></li>
+    <li>Resource table with URLs and short descriptions is provided: <strong>0.5</strong></li>
+    <li>State diagram with transitions exists (see below): <strong>0.5</strong></li>
+    <li>State diagram follows relationships from DL1: <strong>0.5</strong></li>
+    <li>State diagram is correct, states make sense, transitions are clear and all possible transitions documented: <strong>1.0</strong></li>
 </ul>
 </bloquote>
 
@@ -115,10 +115,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|  Resource name       | Resource url          | Resource description          |
+|:-------------------: |:---------------------:|:-----------------------------:|
+|Calendar      		   |                       |Calendar view of schedules     |
+|Schedule       	   |                       |Invidual schedule information  |
+|Repeating schedules   |                       |Schedules that are reoccuring  |
+|Event	        	   |                       |Schedules Events               |
+|Item                  |                       |Schedules items                |
+|Task                  |                       |Schedules tasks                |
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -218,9 +222,9 @@ You can get a maximum of 13.5 points in this section:
 <li>Each request has the correct media type: <strong>0.5</strong></li>
 <li>The media type is used according to its specification: <strong>1.5</strong></li>
 <li>Link relations are described (either in the profile for hypermedia types, or in the resource documentation for the CRUD approach): <strong>1.0</strong>
-	<ul>
-		<li>Do not forget you can use link relations from <a href="http://www.iana.org/assignments/link-relations/link-relations.xhtml">http://www.iana.org/assignments/link-relations/link-relations.xhtml</a></li>
-	</ul>
+    <ul>
+        <li>Do not forget you can use link relations from <a href="http://www.iana.org/assignments/link-relations/link-relations.xhtml">http://www.iana.org/assignments/link-relations/link-relations.xhtml</a></li>
+    </ul>
 </li>
 <li>Attributes are clearly explained ( either in the profile - for hypermedia types - or in the resource documentation - for the CRUD approach -): <strong>1.0</strong></li>
 <li>Examples are provided for each request: <strong>0.5</strong></li>
@@ -272,16 +276,16 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 <bloquote>
 You can get a maximum of 8 points in this section:
 <ul>
-	<li>The justification is clear and coherent, and shows an understanding of REST principles: <strong>2.0</strong></li>
-	<li>The Api is addressable (no errors regarding addressability): <strong>1.0</strong></li>
-	<li>The Api uses correctly the uniform interface: <strong>1.0</strong></li>
-	<li>The Api does not hold state in the server: <strong>0.5</strong></li>
-	<li>The different resources of the API are connected, that is there are not isolated resources: <strong>2.0</strong>
-		<ul>
-			<li>isolated resource is a resource that either is not linked to from anywhere, or doesn't contain links itself</li>
-		</ul>
-	</li>
-	<li>Protocol semantics are clearly provided either by the response or by the profile (If you are using a CRUD API you won't get points in this section): <strong>1.5</strong>
+    <li>The justification is clear and coherent, and shows an understanding of REST principles: <strong>2.0</strong></li>
+    <li>The Api is addressable (no errors regarding addressability): <strong>1.0</strong></li>
+    <li>The Api uses correctly the uniform interface: <strong>1.0</strong></li>
+    <li>The Api does not hold state in the server: <strong>0.5</strong></li>
+    <li>The different resources of the API are connected, that is there are not isolated resources: <strong>2.0</strong>
+        <ul>
+            <li>isolated resource is a resource that either is not linked to from anywhere, or doesn't contain links itself</li>
+        </ul>
+    </li>
+    <li>Protocol semantics are clearly provided either by the response or by the profile (If you are using a CRUD API you won't get points in this section): <strong>1.5</strong>
 </ul>
 
 </bloquote>
