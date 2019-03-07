@@ -168,15 +168,14 @@ You can get a maximum of 1 points after completing this section.
 ___
 
 :pencil2: *This table might serve you as a guide*
-
 |                   |**GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:-----------------:|:-----:|:-----:|:-------:|:------:|:--------:|
-|Calendar           |X      |       |         |X       |          |
+|Calendar           |X      |       |         |        |          |
 |Schedule           |X      |X      |         |X       |X         |  
 |Repeating Schedules|X      |       |X        |        |          |  
-|Event              |       |       |X        |        |X         | 
-|Item               |       |       |X        |        |X         |
-|Task               |       |       |X        |        |X         |  
+|Event              |       |       |X        |X       |X         | 
+|Item               |       |       |X        |X       |X         |
+|Task               |       |       |X        |X       |X         |  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
