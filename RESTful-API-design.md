@@ -175,12 +175,12 @@ ___
 |Schedule                       |X      |X      |         |X       |X         |
 |Repeating Schedules collection |X      |       |         |        |          |  
 |Repeating Schedules            |X      |       |X        |        |          |
-|Event Collection               |       |       |X        |X       |X         |  
-|Event                          |       |       |X        |X       |X         |
-|Item Collection                |       |       |X        |X       |X         | 
-|Item                           |       |       |X        |X       |X         |
-|Task Collection                |       |       |X        |X       |X         |
-|Task                           |       |       |X        |X       |X         |  
+|Event Collection               |X      |       |         |        |          |  
+|Event                          |X      |       |X        |X       |X         |
+|Item Collection                |X      |       |         |        |          | 
+|Item                           |X      |       |X        |X       |X         |
+|Task Collection                |X      |       |         |        |          |
+|Task                           |X      |       |X        |X       |X         |  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
