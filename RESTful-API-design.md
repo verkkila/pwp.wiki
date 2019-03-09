@@ -307,12 +307,27 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*
 
+#### Addressability
+
+If looking at the table in [Resources and relations](#resources-and-relations) you can see that each resource is exposed by its own URI
+
+#### Uniform interface
+
+From table located in [Uniform interface](#uniform-interface) can be seen that resources onlu use predefined methods listed in the table.
+
+#### Statelessness
+
+Eventhough one of our main resource is tied to time does not mean that calling the API requires any state to be known on the server side. This is because timestamps are just data to be stored using our resources. Meaning that the state can be stored and received
+
+#### Connectedness 
+
+In the [State diagram](#resources-and-relations) connectedness/relations of our resources are visible. 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Document + design|Tuomas Koivuaho| ~4h| 
 |||| 
 |||| 
 |||| 
