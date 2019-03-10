@@ -171,8 +171,8 @@ ___
 
 |                               |**GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:-----------------------------:|:-----:|:-----:|:-------:|:------:|:--------:|
-|Schedule collection            |X      |       |         |        |          |
-|Schedule                       |X      |X      |         |X       |X         |
+|Schedule collection            |X      |       |         |X        |          |
+|Schedule                       |X      |X      |         |       |X         |
 |Repeating Schedules collection |X      |       |         |        |          |  
 |Repeating Schedules            |X      |       |X        |        |          |
 |Event Collection               |X      |       |         |        |          |  
