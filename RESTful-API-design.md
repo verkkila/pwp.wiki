@@ -129,7 +129,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Task                                             |/schedules/<schedule_id>/tasks/<task_id>/        |Schedule's individual tasks|
 
 
-:pencil2: *Draw here your state machine diagram*
+![](https://github.com/verkkila/pwp/blob/master/images/ResourceStateDiagram.png)
 
 
 
@@ -327,7 +327,7 @@ In the [State diagram](#resources-and-relations) connectedness/relations of our 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Document + design|Tuomas Koivuaho| ~4h| 
+|Document + design|Tuomas Koivuaho| ~10h| 
 |||| 
 |||| 
 |||| 
