@@ -255,7 +255,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+[Blueprint](https://pwp8.docs.apiary.io/#)
 
 
 
@@ -304,8 +304,6 @@ You can get a maximum of 8 points in this section:
 ---
 
 
-
-:pencil2: *Write here your text*
 
 #### Addressability
 
