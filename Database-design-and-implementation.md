@@ -163,7 +163,7 @@ Table for RecurringRoutine
 |recurring_interval|integer|positive|amount of time between occurrences of this routine|||
 |recurring_count|integer|positive|how many times this routine should repeat|||
 
-![](https://github.com/verkkila/pwp/blob/master/images/database_design.png)
+![](https://github.com/verkkila/pwp/blob/master/docs/images/database_design.png)
 
 
 ## Database implementation
