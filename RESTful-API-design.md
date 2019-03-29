@@ -117,16 +117,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url          | Resource description                            |
 |:---------------------------:|:-------------------------------------------------------------------------:|:-----------------------------:|
-|Schedule collection                    |/schedules/                                                            |Calendar view of schedules     |
-|Schedule       	                             |/schedules/<schedule_id>/                                   |Invidual schedule information  |
-|Repeating schedules collection |/repeating_schedules/                                           |Collection of reoccurring schedules  |
-|Repeating schedules                   |/repeating_schedules/<repeat_id>/                    |Specific reoccurring schedule  |
-|Event collection                          |/schedules/<schedule_id>/events/                       |Schedule's event collection|
-|Event                                           |/schedules/<schedule_id>/events/<event_id>/  |Schedule's individual events|
-|Item collection                            |/schedules/<schedule_id>/items/                        |Schedule's item collection|
-|Item                                             |/schedules/<schedule_id>/items/<item_id>/     |Schedule's individual items|
-|Task collection                            |/schedules/<schedule_id>/tasks/                         |Schedule's task collection|
-|Task                                             |/schedules/<schedule_id>/tasks/<task_id>/        |Schedule's individual tasks|
+|Schedule collection                    |/schedules/ |Calendar view of schedules     |
+|Schedule                           |/schedule/<schedule_id>/                                   |Invidual schedule information  |
+|Event collection                          |/schedule/<schedule_id>/events/                       |Schedule's event collection|
+|Event                                           |/schedule/<schedule_id>/events/<event_id>/  |Schedule's individual events|
+|Item collection                            |/schedule/<schedule_id>/items/                        |Schedule's item collection|
+|Item                                             |/schedule/<schedule_id>/items/<item_id>/     |Schedule's individual items|
+|Task collection                            |/schedule/<schedule_id>/tasks/                         |Schedule's task collection|
+|Task                                             |/schedule/<schedule_id>/tasks/<task_id>/        |Schedule's individual tasks|
 
 
 ![](https://github.com/verkkila/pwp/blob/master/images/ResourceStateDiagram.png)
@@ -173,8 +171,6 @@ ___
 |:-----------------------------:|:-----:|:-----:|:-------:|:------:|:--------:|
 |Schedule collection            |X      |       |         |X        |          |
 |Schedule                       |X      |X      |         |       |X         |
-|Repeating Schedules collection |X      |       |         |        |          |  
-|Repeating Schedules            |X      |       |X        |        |          |
 |Event Collection               |X      |       |         |X        |          |  
 |Event                          |X      |       |X        |        |X         |
 |Item Collection                |X      |       |         |X        |          | 
