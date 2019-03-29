@@ -127,7 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Task                                             |/schedule/<schedule_id>/tasks/<task_id>/        |Schedule's individual tasks|
 
 
-![](https://github.com/verkkila/pwp/blob/master/images/ResourceStateDiagram.png)
+![](https://github.com/verkkila/pwp/blob/master/docs/images/ResourceStateDiagram.png)
 
 
 
