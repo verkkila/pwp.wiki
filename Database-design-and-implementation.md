@@ -154,15 +154,6 @@ Table for Routine
 |start_time|time||starting time of this routine, e.g. 14:00|||
 |end_time|time||end time of this routine, e.g. 16:00|||
 
-Table for RecurringRoutine
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|routine_id|integer|positive|||foreign key to Routine.id|
-|recurring_interval|integer|positive|amount of time between occurrences of this routine|||
-|recurring_count|integer|positive|how many times this routine should repeat|||
-
 ![](https://github.com/verkkila/pwp/blob/master/docs/images/database_design.png)
 
 
