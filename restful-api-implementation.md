@@ -74,9 +74,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
-
-
+|                               |**GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:-----------------------------:|:-----:|:-----:|:-------:|:------:|:--------:|
+|Schedule collection            |X      |       |         |X        |          |
+|Schedule                       |X      |X      |         |       |X         |
+|Event Collection               |X      |       |         |X        |          |  
+|Event                          |X      |       |X        |        |X         |
+|Item Collection                |X      |       |         |X        |          | 
+|Item                           |X      |       |X        |       |X         |
+|Task Collection                |      |       |         |       |          |
+|Task                           |      |       |        |       |         |  
 
 ## Resources implementation
 <details>
@@ -200,7 +207,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Resource implementation|Tuomas Koivuaho|~20h| 
 |||| 
 |||| 
 |||| 

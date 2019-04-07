@@ -321,7 +321,7 @@ In the [State diagram](#resources-and-relations) connectedness/relations of our 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Document + design|Tuomas Koivuaho| ~10h| 
+|Document + design|Tuomas Koivuaho| ~20h| 
 |Documentation + catching up|Mauri Miettinen| ~7h| 
 |||| 
 |||| 
