@@ -208,7 +208,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Resource implementation|Tuomas Koivuaho|~20h| 
-|||| 
+|Resource implementation|Mauri Miettinen|3h| 
 |||| 
 |||| 
 |||| 
