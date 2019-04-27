@@ -271,7 +271,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Item & Schedule views + design|Tuomas Koivuaho| ~15h| 
 |||| 
 |||| 
 |||| 
