@@ -77,6 +77,8 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+The application effectively provides a bare bones user interface for creating and managing schedules and their associated tasks, events and items. When accessed via a web browser, the application serves static HTML files with JavaScript (Ajax) functionality which enable visualizing the results of GET calls and sending POST, PUT and DELETE commands via forms.
+
 ### Functional requirements
 
 ---
@@ -113,9 +115,7 @@ You can get a maximum of 2.0 points in this section:
 ---
 
 
-
-:pencil2: *Write here your text*
-
+Text here
 
 
 ## Client design
