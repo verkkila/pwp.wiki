@@ -77,7 +77,7 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
-The application effectively provides a bare bones user interface for creating and managing schedules and their associated tasks, events and items. When accessed via a web browser, the application serves static HTML files with JavaScript (Ajax) functionality which enable visualizing the results of GET calls and sending POST, PUT and DELETE commands via forms.
+The application effectively provides a bare bones user interface for creating and managing schedules and their associated tasks, events and items. When accessed via a web browser, the application serves static HTML files with JavaScript (Ajax) functionality which enable visualizing the results of GET calls via tables, sending POST and PUT and commands via forms and a simple one-click button for DELETE commands.
 
 ### Functional requirements
 
@@ -116,7 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 ![](https://github.com/verkkila/pwp/blob/master/docs/images/UseCaseDiagram.png)
 
-All of the HTML files follow the same logic, as they call the methods of both the collection (GET, POST) and the individual resource (GET, PUT, DELETE) associated with their respective resource type (either Schedule, Task, Item or Event), using a combination of tables for visualization and forms for editing and sending.
+All of the HTML files follow the same logic, as they call the methods of both the collection (GET, POST) and the individual resource (GET, PUT, DELETE) associated with their respective resource type (either Schedule, Task, Item or Event).
 
 For example: The file "schedules.html" and its associated JavaScript file "schedules.js" utilize the GET and POST methods for the schedule collection resource, and use the GET, PUT and DELETE methods for the individual schedule resources within the collection.
 
@@ -155,7 +155,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+![](https://github.com/verkkila/pwp/blob/master/docs/images/UIDesign.png)
 
 ### Screen workflow
 
@@ -192,7 +192,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![](https://github.com/verkkila/pwp/blob/master/docs/images/ScreenFlowDiagram.png)
 
 ## Client implementation
 
@@ -268,13 +268,16 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![](https://github.com/verkkila/pwp/blob/master/docs/images/Screenshot_schedules.png)
+![](https://github.com/verkkila/pwp/blob/master/docs/images/Screenshot_tasks.png)
+![](https://github.com/verkkila/pwp/blob/master/docs/images/Screenshot_items.png)
+![](https://github.com/verkkila/pwp/blob/master/docs/images/Screenshot_events.png)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Item & Schedule views + design|Tuomas Koivuaho| ~15h| 
-|||| 
+|Documentation|Mauri Miettinen|6h| 
 |||| 
 |||| 
 |||| 
