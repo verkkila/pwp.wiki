@@ -114,9 +114,11 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+![](https://github.com/verkkila/pwp/blob/master/docs/images/UseCaseDiagram.png)
 
-Text here
+All of the HTML files follow the same logic, as they call the methods of both the collection (GET, POST) and the individual resource (GET, PUT, DELETE) associated with their respective resource type (either Schedule, Task, Item or Event), using a combination of tables for visualization and forms for editing and sending.
 
+For example: The file "schedules.html" and its associated JavaScript file "schedules.js" utilize the GET and POST methods for the schedule collection resource, and use the GET, PUT and DELETE methods for the individual schedule resources within the collection.
 
 ## Client design
 ### GUI layout
