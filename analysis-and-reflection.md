@@ -76,8 +76,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+Our RESTful api is really linear. Items, Events and Tasks all have similiar behavior and thus generalizing them into one or making dynamic model would be a improvement when maintaining.
 
+Also adding the option for reccurance is something that we did not implement eventhough it was planned at first.
+
+We also did not implement a way to limit the query on the collections e.g. 50 at a time and hypermedia links pointing to the next 50 as was in the exercise 4. This is something that is necessary when the database grows larger
 
 
 ## Lessons learnt
@@ -115,7 +118,9 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+Instead of making generic resoruces Task, Events and Items, we should have stuck with only e.g. Items and build complexity around that resource. This would have made the api more complex and not so straightforward to implement as currently Items, Tasks and Events are very similiar.
+
+Overall feeling is that necessary basics was learnt for improving skillset in the future, eventhough the project layout was simple.
 
 
 
@@ -154,8 +159,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
-
+As mentioned before, project was really simple and linear and only difficulties was encountered were those around the RESTful. Those difficulties went away while working more on the project and the RESTful concept started becoming more clear.
 
 
 ## Comments about the course
@@ -192,7 +196,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I feel like more and more as the course went on, i started to get better view about what REST is, same was with hypermedia. Eventhough those were introduced first at the lectures the concepts were kind of hard to understand at the beginning. Due to this, it was hard to do implement first few deadlines.
+
+Overall one of the better courses.
 
 # Project management
 ---
@@ -232,7 +238,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Just writing thoughts about course & project|Tuomas Koivuaho|~0.5h| 
 |||| 
 |||| 
 |||| 
