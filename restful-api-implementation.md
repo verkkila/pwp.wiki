@@ -82,8 +82,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 |Event                          |X      |       |X        |        |X         |
 |Item Collection                |X      |       |         |X        |          | 
 |Item                           |X      |       |X        |       |X         |
-|Task Collection                |      |       |         |       |          |
-|Task                           |      |       |        |       |         |  
+|Task Collection                |X      |       |         |X        |          | 
+|Task                           |X      |       |X        |       |X         |
 
 ## Resources implementation
 <details>
