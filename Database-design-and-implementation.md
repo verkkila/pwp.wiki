@@ -296,7 +296,7 @@ In this section you can get a maximum of 2.5 points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Designing models & few tests|Tuomas Koivuaho| 10h| 
-|||| 
+|Charts and tests|Valtteri Erkkilä|9h| 
 |||| 
 |||| 
 |||| 
