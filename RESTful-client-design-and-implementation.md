@@ -278,6 +278,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 |:------: |:----------:|:----------------:|
 |Item & Schedule views + design|Tuomas Koivuaho| ~15h| 
 |Documentation|Mauri Miettinen|6h| 
-|||| 
+|Event and task views|Valtteri Erkkilä|11h| 
 |||| 
 |||| 
