@@ -323,6 +323,6 @@ In the [State diagram](#resources-and-relations) connectedness/relations of our 
 |:------: |:----------:|:----------------:|
 |Document + design|Tuomas Koivuaho| ~20h| 
 |Documentation + catching up|Mauri Miettinen| ~7h| 
-|||| 
+|Documentation|Valtteri Erkkilä|13h| 
 |||| 
 ||||
